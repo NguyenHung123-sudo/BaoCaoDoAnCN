@@ -1,0 +1,59 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Premium dark theme -->
+    <style name="Base.Theme.Appdemo" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#7C3AED</item>
+        <item name="colorPrimaryVariant">#5B21B6</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#059669</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:colorBackground">#0D0D1A</item>
+        <item name="android:windowBackground">#0D0D1A</item>
+        <item name="colorSurface">#1C1C3A</item>
+        <item name="colorOnSurface">#E0E0FF</item>
+
+        <!-- Alert Dialog dark style -->
+        <item name="alertDialogTheme">@style/DarkAlertDialog</item>
+        <item name="android:alertDialogTheme">@style/DarkAlertDialog</item>
+
+        <!-- Switch tint -->
+        <item name="colorAccent">#7C3AED</item>
+
+        <!-- Fix Spinner text colors globally -->
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:spinnerItemStyle">@style/SpinnerItem</item>
+        <item name="android:spinnerDropDownItemStyle">@style/SpinnerDropDownItem</item>
+    </style>
+
+    <style name="Theme.Appdemo" parent="Base.Theme.Appdemo"/>
+
+    <!-- Dark AlertDialog -->
+    <style name="DarkAlertDialog" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <item name="android:background">#1C1C3A</item>
+        <item name="android:textColorPrimary">#E0E0FF</item>
+        <item name="android:textColorSecondary">#8080C0</item>
+        <item name="colorPrimary">#7C3AED</item>
+        <item name="colorAccent">#7C3AED</item>
+        <item name="buttonBarPositiveButtonStyle">@style/DialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/DialogButtonNeutral</item>
+    </style>
+
+    <style name="DialogButton" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">#7C3AED</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="DialogButtonNeutral" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">#6060A0</item>
+    </style>
+
+    <style name="SpinnerDropDownItem" parent="Widget.AppCompat.DropDownItem.Spinner">
+        <item name="android:textColor">#E0E0FF</item>
+        <item name="android:background">#1C1C3A</item>
+        <item name="android:padding">8dp</item>
+    </style>
+
+    <style name="SpinnerItem" parent="Widget.AppCompat.TextView.SpinnerItem">
+        <item name="android:textColor">#E0E0FF</item>
+    </style>
+
+</resources>

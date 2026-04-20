@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_login_gradient">
+
+    <!-- Decorative orb top-left -->
+    <View
+        android:layout_width="280dp"
+        android:layout_height="280dp"
+        android:layout_gravity="top|start"
+        android:layout_marginTop="-80dp"
+        android:layout_marginStart="-80dp"
+        android:background="@drawable/bg_orb_top" />
+
+    <!-- Decorative orb bottom-right -->
+    <View
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:layout_gravity="bottom|end"
+        android:layout_marginBottom="-60dp"
+        android:layout_marginEnd="-60dp"
+        android:background="@drawable/bg_orb_bottom" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <!-- CONTENT CONTAINER -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="32dp"
+            android:paddingBottom="40dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- TOP BAR -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="32dp">
+
+                <ImageView
+                    android:id="@+id/btnBack"
+                    android:src="@android:drawable/ic_media_previous"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:padding="4dp"
+                    android:background="@drawable/bg_glass_card"
+                    android:layout_centerVertical="true"/>
+
+                <TextView
+                    android:text="Tạo danh mục"
+                    android:textColor="#FFFFFF"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.05"
+                    android:layout_centerInParent="true"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </RelativeLayout>
+
+            <!-- GLASS CARD -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:background="@drawable/bg_glass_card"
+                android:padding="24dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- TÊN DANH MỤC -->
+                <EditText
+                    android:id="@+id/edtCategoryName"
+                    android:hint="Tên danh mục..."
+                    android:textColor="#FFFFFF"
+                    android:textColorHint="#99FFFFFF"
+                    android:background="@drawable/bg_input_field"
+                    android:padding="16dp"
+                    android:textSize="16sp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+
+                <!-- CHI PHÍ / THU NHẬP -->
+                <RadioGroup
+                    android:orientation="horizontal"
+                    android:layout_marginTop="24dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <RadioButton
+                        android:id="@+id/rdExpense"
+                        android:text="Chi phí"
+                        android:textColor="#FFFFFF"
+                        android:buttonTint="#FF6B6B"
+                        android:checked="true"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"/>
+
+                    <RadioButton
+                        android:id="@+id/rdIncome"
+                        android:text="Thu nhập"
+                        android:textColor="#FFFFFF"
+                        android:buttonTint="#00FFC6"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"/>
+                </RadioGroup>
+
+                <!-- KẾ HOẠCH -->
+                <TextView
+                    android:text="Kế hoạch chi tiêu"
+                    android:textColor="#AAAAAA"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="32dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_input_field"
+                    android:paddingHorizontal="16dp"
+                    android:paddingVertical="8dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <EditText
+                        android:id="@+id/edtBudget"
+                        android:hint="0"
+                        android:textColor="#FFFFFF"
+                        android:textColorHint="#77FFFFFF"
+                        android:inputType="number"
+                        android:background="@null"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:text=" đ/tháng"
+                        android:textColor="#00FFC6"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+
+                <!-- BIỂU TƯỢNG -->
+                <TextView
+                    android:text="Biểu tượng"
+                    android:textColor="#AAAAAA"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="32dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <GridLayout
+                    android:id="@+id/gridIcon"
+                    android:columnCount="4"
+                    android:layout_marginTop="12dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:useDefaultMargins="true"
+                    android:alignmentMode="alignBounds">
+
+                    <ImageView
+                        android:id="@+id/icon1"
+                        android:src="@drawable/ic_receipt"
+                        android:background="@drawable/bg_orb_top"
+                        android:scaleType="centerInside"
+                        android:tint="#FFFFFF"
+                        android:padding="16dp"
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"/>
+
+                    <ImageView
+                        android:id="@+id/icon2"
+                        android:src="@drawable/ic_plane"
+                        android:background="@drawable/bg_orb_bottom"
+                        android:scaleType="centerInside"
+                        android:tint="#FFFFFF"
+                        android:padding="16dp"
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"/>
+
+                    <ImageView
+                        android:id="@+id/icon3"
+                        android:src="@drawable/ic_tag"
+                        android:background="@drawable/bg_orb_top"
+                        android:scaleType="centerInside"
+                        android:tint="#FFFFFF"
+                        android:padding="16dp"
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"/>
+
+                    <ImageView
+                        android:id="@+id/icon4"
+                        android:src="@drawable/ic_pet"
+                        android:background="@drawable/bg_orb_bottom"
+                        android:scaleType="centerInside"
+                        android:tint="#FFFFFF"
+                        android:padding="16dp"
+                        android:layout_width="64dp"
+                        android:layout_height="64dp"/>
+
+                </GridLayout>
+
+                <!-- MÀU SẮC -->
+                <TextView
+                    android:text="Màu sắc"
+                    android:textColor="#AAAAAA"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="32dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_marginTop="12dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <View
+                        android:id="@+id/color1"
+                        android:background="@drawable/bg_orb_top"
+                        android:backgroundTint="#FF6B6B"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_marginEnd="16dp"/>
+
+                    <View
+                        android:id="@+id/color2"
+                        android:background="@drawable/bg_orb_bottom"
+                        android:backgroundTint="#FFA726"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_marginEnd="16dp"/>
+
+                    <View
+                        android:id="@+id/color3"
+                        android:background="@drawable/bg_orb_top"
+                        android:backgroundTint="#00FFC6"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_marginEnd="16dp"/>
+
+                    <View
+                        android:id="@+id/color4"
+                        android:background="@drawable/bg_orb_bottom"
+                        android:backgroundTint="#29B6F6"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_marginEnd="16dp"/>
+
+                    <View
+                        android:id="@+id/color5"
+                        android:background="@drawable/bg_orb_top"
+                        android:backgroundTint="#AB47BC"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_marginEnd="16dp"/>
+                </LinearLayout>
+
+                <!-- BUTTON THÊM -->
+                <Button
+                    android:id="@+id/btnAddCategory"
+                    android:text="TẠO DANH MỤC LƯU"
+                    android:textSize="15sp"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.05"
+                    android:background="@drawable/bg_button_primary"
+                    android:layout_marginTop="40dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>

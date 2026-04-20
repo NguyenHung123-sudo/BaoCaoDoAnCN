@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="@drawable/bg_glass_card"
+    android:layout_marginBottom="8dp"
+    android:padding="14dp">
+
+    <!-- Flag -->
+    <TextView
+        android:id="@+id/txtCurrencyFlag"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:gravity="center"
+        android:textSize="24sp"/>
+
+    <!-- Code + Name -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginStart="12dp">
+
+        <TextView
+            android:id="@+id/txtCurrencyCode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#E0E0FF"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/txtCurrencyName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#6060A0"
+            android:textSize="12sp"
+            android:layout_marginTop="2dp"/>
+    </LinearLayout>
+
+    <!-- Symbol + Preview -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="end">
+
+        <TextView
+            android:id="@+id/txtCurrencySymbol"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#7C3AED"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="end"/>
+
+        <TextView
+            android:id="@+id/txtCurrencyPreview"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#4040A0"
+            android:textSize="11sp"
+            android:gravity="end"
+            android:layout_marginTop="2dp"/>
+    </LinearLayout>
+
+    <!-- Check mark -->
+    <TextView
+        android:id="@+id/txtCurrencyCheck"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:text="✓"
+        android:textColor="#00FFC6"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:layout_marginStart="8dp"
+        android:visibility="gone"/>
+
+</LinearLayout>

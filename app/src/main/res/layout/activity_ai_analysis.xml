@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_login_gradient">
+
+    <View android:layout_width="280dp" android:layout_height="280dp"
+        android:layout_gravity="top|end" android:layout_marginTop="-80dp" android:layout_marginEnd="-80dp"
+        android:background="@drawable/bg_orb_top"/>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingHorizontal="18dp"
+            android:paddingTop="54dp" android:paddingBottom="40dp">
+
+            <!-- HEADER -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:layout_marginBottom="20dp">
+                <TextView android:id="@+id/btnBack"
+                    android:layout_width="40dp" android:layout_height="40dp"
+                    android:text="←" android:textColor="#FFFFFF" android:textSize="22sp"
+                    android:gravity="center" android:clickable="true" android:focusable="true"
+                    android:background="?attr/selectableItemBackgroundBorderless"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="🤖  AI Phân Tích"
+                    android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold"
+                    android:gravity="center" android:layout_marginEnd="40dp"/>
+            </LinearLayout>
+
+            <!-- FINANCIAL SCORE CARD -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_purple"
+                android:orientation="vertical" android:gravity="center"
+                android:padding="24dp" android:layout_marginBottom="16dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="ĐIỂM TÀI CHÍNH" android:textColor="#BBBBFF"
+                    android:textSize="11sp" android:letterSpacing="0.12" android:textStyle="bold"/>
+
+                <TextView android:id="@+id/txtFinancialScore"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="--" android:textColor="#00FFC6"
+                    android:textSize="72sp" android:textStyle="bold"
+                    android:layout_marginTop="4dp"/>
+
+                <TextView android:id="@+id/txtScoreLabel"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Đang tính..." android:textColor="#E0E0FF"
+                    android:textSize="16sp" android:textStyle="bold"/>
+
+                <ProgressBar android:id="@+id/progressScore"
+                    style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+                    android:layout_width="match_parent" android:layout_height="8dp"
+                    android:max="100" android:progress="0"
+                    android:progressTint="#00FFC6"
+                    android:layout_marginTop="16dp"/>
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Thang điểm 0–100 (như điểm tín dụng)"
+                    android:textColor="#6666AA" android:textSize="11sp"
+                    android:gravity="center" android:layout_marginTop="8dp"/>
+            </LinearLayout>
+
+            <!-- ROW: Savings + Forecast -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginBottom="16dp">
+
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:background="@drawable/bg_card_green"
+                    android:orientation="vertical" android:gravity="center"
+                    android:padding="16dp" android:layout_marginEnd="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="💰 TIẾT KIỆM THÁNG" android:textColor="#AAFFC8"
+                        android:textSize="10sp" android:textStyle="bold"/>
+                    <TextView android:id="@+id/txtTotalSaving"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="--" android:textColor="#FFFFFF"
+                        android:textSize="18sp" android:textStyle="bold"
+                        android:layout_marginTop="4dp" android:maxLines="2"/>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:background="@drawable/bg_card_red"
+                    android:orientation="vertical" android:gravity="center"
+                    android:padding="16dp" android:layout_marginStart="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🏆 CHI NHIỀU NHẤT" android:textColor="#FFAAAA"
+                        android:textSize="10sp" android:textStyle="bold"/>
+                    <TextView android:id="@+id/txtTopCategory"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="--" android:textColor="#FFFFFF"
+                        android:textSize="12sp" android:layout_marginTop="4dp" android:maxLines="3"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- FORECAST CARD -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_glass_card"
+                android:orientation="vertical" android:padding="18dp"
+                android:layout_marginBottom="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="📈  DỰ BÁO CUỐI THÁNG" android:textColor="#E0E0FF"
+                    android:textSize="12sp" android:textStyle="bold" android:letterSpacing="0.08"
+                    android:layout_marginBottom="10dp"/>
+                <TextView android:id="@+id/txtForecast"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="Đang phân tích..." android:textColor="#CCCCFF"
+                    android:textSize="14sp" android:lineSpacingExtra="4dp"/>
+            </LinearLayout>
+
+            <!-- AI INSIGHTS CARD -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_glass_card"
+                android:orientation="vertical" android:padding="18dp"
+                android:layout_marginBottom="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="💡  GỢI Ý THÔNG MINH" android:textColor="#E0E0FF"
+                    android:textSize="12sp" android:textStyle="bold" android:letterSpacing="0.08"
+                    android:layout_marginBottom="10dp"/>
+                <LinearLayout android:id="@+id/layoutInsights"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical"/>
+            </LinearLayout>
+
+            <!-- ANOMALY DETECTION CARD -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_glass_card"
+                android:orientation="vertical" android:padding="18dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🔍  PHÁT HIỆN BẤT THƯỜNG" android:textColor="#E0E0FF"
+                    android:textSize="12sp" android:textStyle="bold" android:letterSpacing="0.08"
+                    android:layout_marginBottom="10dp"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="So sánh 2 tuần này vs 2 tuần trước"
+                    android:textColor="#6666AA" android:textSize="11sp"
+                    android:layout_marginBottom="10dp"/>
+                <LinearLayout android:id="@+id/layoutAnomalies"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

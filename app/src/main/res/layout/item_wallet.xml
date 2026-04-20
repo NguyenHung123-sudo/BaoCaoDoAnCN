@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_glass_card"
+    android:layout_marginBottom="10dp"
+    android:padding="16dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical">
+
+        <!-- Icon circle -->
+        <LinearLayout android:layout_width="48dp" android:layout_height="48dp"
+            android:background="@drawable/bg_chip_round" android:gravity="center"
+            android:layout_marginEnd="14dp">
+            <TextView android:id="@+id/txtWalletIcon"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="💵" android:textSize="22sp"/>
+        </LinearLayout>
+
+        <!-- Info -->
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView android:id="@+id/txtWalletName"
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Ví tiền mặt" android:textColor="#FFFFFF"
+                    android:textSize="15sp" android:textStyle="bold"/>
+                <TextView android:id="@+id/txtWalletDefault"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="MẶC ĐỊNH" android:textColor="#00FFC6"
+                    android:textSize="9sp" android:textStyle="bold"
+                    android:paddingHorizontal="6dp" android:paddingVertical="2dp"
+                    android:background="@drawable/bg_chip_round" android:visibility="gone"/>
+            </LinearLayout>
+            <TextView android:id="@+id/txtWalletType"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Tiền mặt" android:textColor="#8888BB"
+                android:textSize="12sp" android:layout_marginTop="2dp"/>
+        </LinearLayout>
+
+        <!-- Balance -->
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="vertical" android:gravity="end">
+            <TextView android:id="@+id/txtWalletBalance"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="0 đ" android:textColor="#00FFC6"
+                android:textSize="15sp" android:textStyle="bold"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Actions -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="end" android:layout_marginTop="10dp">
+        <ImageButton android:id="@+id/btnEditWallet"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:src="@android:drawable/ic_menu_edit"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:tint="#8888BB" android:contentDescription="Sửa"/>
+        <ImageButton android:id="@+id/btnDeleteWallet"
+            android:layout_width="36dp" android:layout_height="36dp"
+            android:src="@android:drawable/ic_menu_delete"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:tint="#FF5252" android:contentDescription="Xóa"
+            android:layout_marginStart="4dp"/>
+    </LinearLayout>
+</LinearLayout>

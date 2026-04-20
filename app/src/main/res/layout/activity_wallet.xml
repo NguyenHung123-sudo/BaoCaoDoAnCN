@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_login_gradient">
+
+    <!-- Decorative glows -->
+    <View android:layout_width="300dp" android:layout_height="300dp"
+        android:layout_gravity="top|end" android:layout_marginTop="-80dp" android:layout_marginEnd="-80dp"
+        android:background="@drawable/bg_orb_top"/>
+    <View android:layout_width="200dp" android:layout_height="200dp"
+        android:layout_gravity="bottom|start" android:layout_marginBottom="-60dp" android:layout_marginStart="-60dp"
+        android:background="@drawable/bg_orb_bottom"/>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scrollbars="none">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingHorizontal="18dp"
+            android:paddingTop="56dp" android:paddingBottom="40dp">
+
+            <!-- HEADER -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:layout_marginBottom="20dp">
+                <TextView android:id="@+id/btnBack"
+                    android:layout_width="40dp" android:layout_height="40dp"
+                    android:text="←" android:textColor="#FFFFFF" android:textSize="22sp"
+                    android:gravity="center" android:clickable="true" android:focusable="true"
+                    android:background="?attr/selectableItemBackgroundBorderless"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="💼  Quản lý ví"
+                    android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold"
+                    android:gravity="center" android:layout_marginEnd="40dp"/>
+            </LinearLayout>
+
+            <!-- TOTAL ASSETS CARD -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_purple"
+                android:orientation="vertical" android:gravity="center"
+                android:padding="24dp" android:layout_marginBottom="20dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="TỔNG TÀI SẢN" android:textColor="#BBBBFF"
+                    android:textSize="11sp" android:letterSpacing="0.12" android:textStyle="bold"/>
+
+                <TextView android:id="@+id/txtTotalAssets"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0 đ" android:textColor="#FFFFFF"
+                    android:textSize="36sp" android:textStyle="bold"
+                    android:layout_marginTop="6dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Tất cả ví cộng lại" android:textColor="#8888BB"
+                    android:textSize="12sp" android:layout_marginTop="4dp"/>
+            </LinearLayout>
+
+            <!-- ACTION BUTTONS -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginBottom="20dp">
+                <TextView android:id="@+id/btnAddWallet"
+                    android:layout_width="0dp" android:layout_height="48dp"
+                    android:layout_weight="1" android:layout_marginEnd="8dp"
+                    android:text="➕ Thêm ví"
+                    android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold"
+                    android:gravity="center" android:background="@drawable/bg_button_primary"
+                    android:clickable="true" android:focusable="true"/>
+
+                <TextView android:id="@+id/btnTransfer"
+                    android:layout_width="0dp" android:layout_height="48dp"
+                    android:layout_weight="1" android:layout_marginStart="8dp"
+                    android:text="💸 Chuyển tiền"
+                    android:textColor="#FFFFFF" android:textSize="14sp" android:textStyle="bold"
+                    android:gravity="center" android:background="@drawable/bg_card_green"
+                    android:clickable="true" android:focusable="true"/>
+            </LinearLayout>
+
+            <!-- WALLETS LIST -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_glass_card"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="💳  DANH SÁCH VÍ" android:textColor="#E0E0FF"
+                    android:textSize="12sp" android:letterSpacing="0.1" android:textStyle="bold"
+                    android:layout_marginBottom="12dp"/>
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rcvWallets"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"/>
+            </LinearLayout>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="💡 Giữ lâu vào ví để đặt làm ví mặc định"
+                android:textColor="#5050A0" android:textSize="12sp"
+                android:gravity="center" android:layout_marginTop="12dp"/>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

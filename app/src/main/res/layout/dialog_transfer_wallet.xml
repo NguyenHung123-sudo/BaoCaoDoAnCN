@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Từ ví" android:textColor="#AAAACC" android:textSize="13sp"
+        android:layout_marginBottom="4dp"/>
+    <Spinner android:id="@+id/spinFromWallet"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:background="@drawable/bg_glass_card" android:layout_marginBottom="12dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Đến ví" android:textColor="#AAAACC" android:textSize="13sp"
+        android:layout_marginBottom="4dp"/>
+    <Spinner android:id="@+id/spinToWallet"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:background="@drawable/bg_glass_card" android:layout_marginBottom="12dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Số tiền (đ)" android:textColor="#AAAACC" android:textSize="13sp"
+        android:layout_marginBottom="4dp"/>
+    <EditText android:id="@+id/edtTransferAmount"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:hint="Nhập số tiền cần chuyển"
+        android:textColor="#FFFFFF" android:textColorHint="#8888CC"
+        android:background="@drawable/bg_glass_card"
+        android:padding="12dp" android:textSize="14sp"
+        android:inputType="numberDecimal"/>
+</LinearLayout>

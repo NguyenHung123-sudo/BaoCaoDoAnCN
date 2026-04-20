@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_glass_card"
+    android:padding="20dp">
+
+    <!-- Category Spinner -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DANH MỤC"
+        android:textColor="#9090CC"
+        android:textSize="10sp"
+        android:letterSpacing="0.12"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerRecurringCategory"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_input_field"
+        android:paddingHorizontal="12dp"/>
+
+    <!-- Type -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="LOẠI GIAO DỊCH"
+        android:textColor="#9090CC"
+        android:textSize="10sp"
+        android:letterSpacing="0.12"
+        android:textStyle="bold"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="8dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerRecurringType"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_input_field"
+        android:paddingHorizontal="12dp"/>
+
+    <!-- Frequency -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TẦN SUẤT"
+        android:textColor="#9090CC"
+        android:textSize="10sp"
+        android:letterSpacing="0.12"
+        android:textStyle="bold"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="8dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerFrequency"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_input_field"
+        android:paddingHorizontal="12dp"/>
+
+    <!-- Amount -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SỐ TIỀN (đ)"
+        android:textColor="#9090CC"
+        android:textSize="10sp"
+        android:letterSpacing="0.12"
+        android:textStyle="bold"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/edtRecurringAmount"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="VD: 100,000"
+        android:textColorHint="#6666AA"
+        android:textColor="#E0E0FF"
+        android:textSize="15sp"
+        android:background="@drawable/bg_input_field"
+        android:paddingHorizontal="14dp"
+        android:inputType="number"/>
+
+    <!-- Day -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="NGÀY TRONG THÁNG / TUẦN"
+        android:textColor="#9090CC"
+        android:textSize="10sp"
+        android:letterSpacing="0.12"
+        android:textStyle="bold"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/edtRecurringDay"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="VD: 1, 15, 28..."
+        android:textColorHint="#6666AA"
+        android:textColor="#E0E0FF"
+        android:textSize="15sp"
+        android:background="@drawable/bg_input_field"
+        android:paddingHorizontal="14dp"
+        android:inputType="number"/>
+
+    <!-- Note -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="GHI CHÚ"
+        android:textColor="#9090CC"
+        android:textSize="10sp"
+        android:letterSpacing="0.12"
+        android:textStyle="bold"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/edtRecurringNote"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Ghi chú (tuỳ chọn)"
+        android:textColorHint="#6666AA"
+        android:textColor="#E0E0FF"
+        android:textSize="15sp"
+        android:background="@drawable/bg_input_field"
+        android:paddingHorizontal="14dp"/>
+
+</LinearLayout>

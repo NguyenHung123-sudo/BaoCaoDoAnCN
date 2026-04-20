@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_glass_card"
+    android:padding="20dp">
+
+    <!-- Goal Name -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TÊN MỤC TIÊU"
+        android:textColor="#9090CC"
+        android:textSize="10sp"
+        android:letterSpacing="0.12"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/edtGoalName"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="VD: Mua xe, du lịch..."
+        android:textColorHint="#6666AA"
+        android:textColor="#E0E0FF"
+        android:textSize="15sp"
+        android:background="@drawable/bg_input_field"
+        android:paddingHorizontal="14dp"/>
+
+    <!-- Target Amount -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SỐ TIỀN MỤC TIÊU (đ)"
+        android:textColor="#9090CC"
+        android:textSize="10sp"
+        android:letterSpacing="0.12"
+        android:textStyle="bold"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/edtGoalTarget"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="VD: 50,000,000"
+        android:textColorHint="#6666AA"
+        android:textColor="#E0E0FF"
+        android:textSize="15sp"
+        android:background="@drawable/bg_input_field"
+        android:paddingHorizontal="14dp"
+        android:inputType="numberDecimal"/>
+
+    <!-- Current Amount -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ĐÃ TIẾT KIỆM ĐƯỢC (đ)"
+        android:textColor="#9090CC"
+        android:textSize="10sp"
+        android:letterSpacing="0.12"
+        android:textStyle="bold"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/edtGoalCurrent"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="VD: 0"
+        android:textColorHint="#6666AA"
+        android:textColor="#E0E0FF"
+        android:textSize="15sp"
+        android:background="@drawable/bg_input_field"
+        android:paddingHorizontal="14dp"
+        android:inputType="numberDecimal"/>
+
+    <!-- Deadline -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="HẠN CHÓT (TÙY CHỌN)"
+        android:textColor="#9090CC"
+        android:textSize="10sp"
+        android:letterSpacing="0.12"
+        android:textStyle="bold"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="8dp"/>
+
+    <LinearLayout
+        android:id="@+id/btnPickDeadline"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_input_field"
+        android:paddingHorizontal="14dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="📅"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:id="@+id/txtDeadlineDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chọn ngày..."
+            android:textColor="#8888CC"
+            android:textSize="14sp"/>
+    </LinearLayout>
+
+    <!-- Monthly Preview -->
+    <TextView
+        android:id="@+id/txtMonthlyPreview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="8dp"
+        android:background="@drawable/bg_card_purple"
+        android:textColor="#DDDDFF"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:visibility="gone"/>
+
+</LinearLayout>
